@@ -163,7 +163,7 @@
           (then "in Ion 1.0 binary"
                 (ivm 1 0)
                 (binary "52 82 81")
-                (denotes (Decimal -1 2))
+                (denotes (Decimal -1 2)))
           (each "in Ion 1.0 text"
                 (ivm 1 0)
                 (each (text "-1d2")
